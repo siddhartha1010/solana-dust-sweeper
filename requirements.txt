@@ -1,0 +1,6 @@
+solana
+solders
+fastapi
+python-dotenv
+aiohttp
+uvicorn
