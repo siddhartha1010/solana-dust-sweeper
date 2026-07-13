@@ -1,4 +1,4 @@
-# 🧹 Solana Terminal Dust Sweeper
+# Solana Terminal Dust Sweeper
 
 A command-line tool that reclaims SOL locked in **dust** — the tiny, worthless
 leftover token balances that pile up in a Solana wallet from airdrops, failed
@@ -18,7 +18,7 @@ Un-swappable crumbs are **batched up to 3 per transaction** (3 burns + 3 closes)
 to stay under Solana's 1232-byte limit. Sweeping 20 junk accounts reclaims
 roughly **20 × 0.00204 ≈ 0.04 SOL** in a handful of transactions.
 
-## ✅ Live Devnet Proof
+## Live Devnet Proof
 
 Not a simulation — run end-to-end on **Solana Devnet**. `python main.py` scanned a
 real wallet, found its token accounts, and swept **2 dust accounts in one atomic
